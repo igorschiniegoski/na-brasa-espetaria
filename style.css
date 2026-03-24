@@ -393,9 +393,8 @@ section {
 }
 
 .service-card:hover {
-    transform: translateY(-10px);
+    /* Efeitos de hover removidos a pedido do usuário */
     border-top-color: var(--primary-color);
-    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
 }
 
 .service-icon {
